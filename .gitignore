@@ -1,0 +1,12 @@
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# editors and OS
+.vscode/
+.DS_Store
