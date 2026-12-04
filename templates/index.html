@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Notice Helper</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header class="top">
+        <div class="wrap">
+            <h1>Notice Helper</h1>
+            <p class="tagline">Paste a Finnish notice from school. Get a plain summary, your to-do list with deadlines, and the Finnish words worth learning.</p>
+        </div>
+    </header>
+    <main class="wrap">
+        {% if demo %}
+        <p class="banner" role="status">Demo mode: no API key is set, so the app shows a fixed example answer. See README to connect a real model.</p>
+        {% endif %}
+        <form id="explain-form" class="card">
+            <label for="notice">Paste your Finnish notice here:</label>
+            <textarea id="notice" name="text" rows="10" maxlength="{{ max_chars }}" 
+            placeholder="Paste an e-mail, Moodle announcement or letter in Finnish..."></textarea>
+            <div class="row">
+                <span id="counter" class="muted"> 0 / {{ max_chars }}</span>
+                <span class="muted">E-mails, phone numbers, personal ID codes and IBANs are hidden before the text is sent to the AI.</span>
+            </div>
+            <div class="samples">
+                <span class="muted">Try a sample:</span>
+                {% for sample in samples %}
+                <button type="button" class="chip" data-text="{{sample.text}}">{{sample.title}}</button>
+                {% endfor %}
+            </div>
+            <div class="row">
+                <label for="language" class="inline">Explanation Language:</label>
+                <select id="language" name="language">
+                    {% for lang in languages %}
+                    <option value="{{lang}}">{{lang}}</option>
+                    {% endfor %}
+                </select>
+                <button type="submit" id="submit" class="primary">Explain</button>
+            </div>
+        </form>
+        <p id="error" class="error" role="alert" hidden></p>
+        <p id="loading" class="muted" hidden>Reading the notice…</p>
+
+        <section id="result" hidden>
+            <div class="card">
+                <h2>Summary</h2>
+                <p id="summary"></p>
+                <p id="masked" class="muted"></p>
+            </div>
+            <div class="card">
+                <h2>What you need to do</h2>
+                <ul id="actions" class="actions"></ul>
+            </div>
+            <div class="card">
+                <h2>Finnish words to learn</h2>
+                <table class="terms" >
+                    <thead>
+                        <tr>
+                            <th>In the text</th>
+                            <th>Dictionary form</th>
+                            <th>Meaning</th>
+                        </tr>
+                        </thead>
+                        <tbody id="terms"></tbody>
+                </table>
+                </div>
+                <div class="card" id="reply-card" hidden>
+                    <h2>Suggested Reply</h2>
+                    <p id="reply-fi" class="reply"></p>
+                    <p id="reply-tr" class="muted"></p>
+                    <button type="button" id="copy" class="chip">
+                        Copy Finnish reply
+                    </button>
+                </div>
+                <div class="card" id="warnings-card" hidden>
+                    <h2>Checks</h2>
+                    <ul id="warnings"></ul>
+                </div>
+                <p class="muted small">AI can make mistakes. Always check important dates in the original notice.</p>
+        </section>
+
+
+    </main>
+    <script src="{{ url_for('static', filename='app.js') }}"></script>
+
+
+</body>
+</html>
