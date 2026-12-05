@@ -10,3 +10,7 @@ venv/
 # editors and OS
 .vscode/
 .DS_Store
+
+# local test scripts
+try_*.py
+list_models.py
