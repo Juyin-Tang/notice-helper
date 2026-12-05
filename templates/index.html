@@ -11,7 +11,7 @@
     <header class="top">
         <div class="wrap">
             <h1>Notice Helper</h1>
-            <p class="tagline">Paste a Finnish notice from school. Get a plain summary, your to-do list with deadlines, and the Finnish words worth learning.</p>
+            <p class="tagline">Paste a message from school. See what you need to do and by when, in your own language.</p>
         </div>
     </header>
     <main class="wrap">
@@ -19,12 +19,12 @@
         <p class="banner" role="status">Demo mode: no API key is set, so the app shows a fixed example answer. See README to connect a real model.</p>
         {% endif %}
         <form id="explain-form" class="card">
-            <label for="notice">Paste your Finnish notice here:</label>
+            <label for="notice">Paste a message from school (Finnish or English):</label>
             <textarea id="notice" name="text" rows="10" maxlength="{{ max_chars }}" 
-            placeholder="Paste an e-mail, Moodle announcement or letter in Finnish..."></textarea>
+            placeholder="Paste an e-mail, Moodle announcement or letter..."></textarea>
             <div class="row">
                 <span id="counter" class="muted"> 0 / {{ max_chars }}</span>
-                <span class="muted">E-mails, phone numbers, personal ID codes and IBANs are hidden before the text is sent to the AI.</span>
+                <span class="muted">E-mail addresses and phone numbers are hidden before the text is sent to the AI.</span>
             </div>
             <div class="samples">
                 <span class="muted">Try a sample:</span>
@@ -43,45 +43,46 @@
             </div>
         </form>
         <p id="error" class="error" role="alert" hidden></p>
-        <p id="loading" class="muted" hidden>Reading the notice…</p>
+        <p id="loading" class="muted" hidden>Reading the message…</p>
 
-        <section id="result" hidden>
+            <section id="result" hidden>
+            <div class="card">
+                <h2>What you need to do</h2>
+                <ul id="actions" class="actions"></ul>
+                <p class="muted small">Deadlines are copied exactly from the message, so you can find them in the original.</p>
+            </div>
             <div class="card">
                 <h2>Summary</h2>
                 <p id="summary"></p>
                 <p id="masked" class="muted"></p>
             </div>
-            <div class="card">
-                <h2>What you need to do</h2>
-                <ul id="actions" class="actions"></ul>
-            </div>
-            <div class="card">
-                <h2>Finnish words to learn</h2>
-                <table class="terms" >
+            <div class="card" id="terms-card" hidden>
+                <h2>Finnish words in this message</h2>
+                <table class="terms">
                     <thead>
                         <tr>
                             <th>In the text</th>
                             <th>Dictionary form</th>
                             <th>Meaning</th>
                         </tr>
-                        </thead>
-                        <tbody id="terms"></tbody>
+                    </thead>
+                    <tbody id="terms"></tbody>
                 </table>
-                </div>
-                <div class="card" id="reply-card" hidden>
-                    <h2>Suggested Reply</h2>
-                    <p id="reply-fi" class="reply"></p>
-                    <p id="reply-tr" class="muted"></p>
-                    <button type="button" id="copy" class="chip">
-                        Copy Finnish reply
-                    </button>
-                </div>
-                <div class="card" id="warnings-card" hidden>
-                    <h2>Checks</h2>
-                    <ul id="warnings"></ul>
-                </div>
-                <p class="muted small">AI can make mistakes. Always check important dates in the original notice.</p>
+            </div>
+            <div class="card" id="reply-card" hidden>
+                <h2>Suggested reply</h2>
+                <p id="reply-text" class="reply"></p>
+                <p id="reply-translation" class="muted"></p>
+                <p class="muted small">This is only a draft. Check and edit it before you send it.</p>
+                <button type="button" id="copy" class="chip">Copy reply</button>
+            </div>
+            <div class="card" id="warnings-card" hidden>
+                <h2>Checks</h2>
+                <ul id="warnings"></ul>
+            </div>
+            <p class="muted small">AI can make mistakes. Always check important dates in the original message.</p>
         </section>
+        
 
 
     </main>
