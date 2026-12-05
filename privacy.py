@@ -37,7 +37,7 @@ def restore(value, replacements):
         return new_list
     if isinstance(value, dict):
         new_dict = {}
-        for key, item in value.items():               
-            new_dict[key] = restore(item, replacements)  
+        for key, item in value.items():
+            new_dict[key] = restore(item, replacements)
         return new_dict
     return value
