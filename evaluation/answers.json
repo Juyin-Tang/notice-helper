@@ -1,0 +1,641 @@
+[
+  {
+    "case": "Course registration (sample 1)",
+    "run": 1,
+    "answer": {
+      "summary": "The university reminds you that course registration for the spring term 2027 ends on 13 December 2026 at 23:59. Attendance registration must be done by 31 December 2026, otherwise your study rights may end. Contact the study office for more information.",
+      "action_items": [
+        {
+          "task": "Register for spring term 2027 courses in OMA service",
+          "deadline": "13.12.2026 klo 23.59"
+        },
+        {
+          "task": "Complete attendance registration for the spring term",
+          "deadline": "31.12.2026"
+        }
+      ],
+      "key_terms": [
+        {
+          "finnish": "ilmoittautuminen",
+          "base_form": "ilmoittautua",
+          "meaning": "registration"
+        },
+        {
+          "finnish": "kevätlukukauden",
+          "base_form": "kevätlukukausi",
+          "meaning": "spring term"
+        },
+        {
+          "finnish": "opintojakso",
+          "base_form": "opintojakso",
+          "meaning": "course module"
+        },
+        {
+          "finnish": "läsnäoloilmoittautuminen",
+          "base_form": "läsnäoloilmoittautua",
+          "meaning": "attendance registration"
+        },
+        {
+          "finnish": "opiskeluoikeus",
+          "base_form": "opiskeluoikeus",
+          "meaning": "study right"
+        },
+        {
+          "finnish": "opintopalvelut",
+          "base_form": "opintopalvelu",
+          "meaning": "study services"
+        }
+      ],
+      "reply_draft": null,
+      "warnings": []
+    }
+  },
+  {
+    "case": "Course registration (sample 1)",
+    "run": 2,
+    "answer": {
+      "summary": "The student is reminded that course registration for the spring term 2027 ends on 13 December 2026 at 23:59. Attendance registration must be done by 31 December 2026, otherwise the study right may end.",
+      "action_items": [
+        {
+          "task": "Register for spring term 2027 courses in the OMA service",
+          "deadline": "13.12.2026 klo 23.59"
+        },
+        {
+          "task": "Complete attendance registration for the spring term",
+          "deadline": "31.12.2026"
+        }
+      ],
+      "key_terms": [
+        {
+          "finnish": "ilmoittautuminen",
+          "base_form": "ilmoittautuminen",
+          "meaning": "registration"
+        },
+        {
+          "finnish": "opintojakso",
+          "base_form": "opintojakso",
+          "meaning": "course unit"
+        },
+        {
+          "finnish": "läsnäoloilmoittautuminen",
+          "base_form": "läsnäoloilmoittautuminen",
+          "meaning": "attendance registration"
+        },
+        {
+          "finnish": "opintopalvelut",
+          "base_form": "opintopalvelu",
+          "meaning": "student services"
+        },
+        {
+          "finnish": "opiskeluoikeus",
+          "base_form": "opiskeluoikeus",
+          "meaning": "right to study"
+        },
+        {
+          "finnish": "puh.",
+          "base_form": "puhelin",
+          "meaning": "phone"
+        }
+      ],
+      "reply_draft": null,
+      "warnings": []
+    }
+  },
+  {
+    "case": "Thesis info session (sample 2)",
+    "run": 1,
+    "answer": {
+      "summary": "You are invited to the thesis start information session on Wednesday 9 December 2026 at 14:00‑15:30, either on the Myllypuro campus or via Zoom. Register in Moodle by 7 December and bring a preliminary topic proposal if you have one.",
+      "action_items": [
+        {
+          "task": "Register for the information session in Moodle",
+          "deadline": "7.12."
+        },
+        {
+          "task": "Attend the thesis start information session",
+          "deadline": "9.12.2026 klo 14.00–15.30"
+        },
+        {
+          "task": "Bring a preliminary topic proposal to the session",
+          "deadline": "9.12.2026 klo 14.00–15.30"
+        }
+      ],
+      "key_terms": [
+        {
+          "finnish": "opinnäytetyö",
+          "base_form": "opinnäytetyö",
+          "meaning": "thesis"
+        },
+        {
+          "finnish": "aloitusinfo",
+          "base_form": "aloitusinfo",
+          "meaning": "starting information"
+        },
+        {
+          "finnish": "keskiviikkona",
+          "base_form": "keskiviikko",
+          "meaning": "Wednesday"
+        },
+        {
+          "finnish": "Myllypuron",
+          "base_form": "Myllypuro",
+          "meaning": "Myllypuro (campus name)"
+        },
+        {
+          "finnish": "Zoomissa",
+          "base_form": "Zoom",
+          "meaning": "Zoom (online platform)"
+        },
+        {
+          "finnish": "aihe-ehdotus",
+          "base_form": "aihe-ehdotus",
+          "meaning": "topic proposal"
+        }
+      ],
+      "reply_draft": null,
+      "warnings": [
+        "The year for the 7.12. deadline is not specified."
+      ]
+    }
+  },
+  {
+    "case": "Thesis info session (sample 2)",
+    "run": 2,
+    "answer": {
+      "summary": "You are invited to the thesis start information session on Wednesday 9 December 2026 at 14:00–15:30, either on the Myllypuro campus or via Zoom. Register in Moodle by 7 December and bring a preliminary topic proposal if you have one.",
+      "action_items": [
+        {
+          "task": "Register for the information session in Moodle",
+          "deadline": "7.12."
+        },
+        {
+          "task": "Attend the thesis start information session (bring a preliminary topic proposal if you have one)",
+          "deadline": "9.12.2026 klo 14.00–15.30"
+        }
+      ],
+      "key_terms": [
+        {
+          "finnish": "opinnäytetyö",
+          "base_form": "opinnäytetyö",
+          "meaning": "thesis"
+        },
+        {
+          "finnish": "aloitusinfo",
+          "base_form": "aloitusinfo",
+          "meaning": "start information"
+        },
+        {
+          "finnish": "keskiviikkona",
+          "base_form": "keskiviikko",
+          "meaning": "on Wednesday"
+        },
+        {
+          "finnish": "kampuksella",
+          "base_form": "kampus",
+          "meaning": "on campus"
+        },
+        {
+          "finnish": "Zoomissa",
+          "base_form": "Zoom",
+          "meaning": "in Zoom"
+        },
+        {
+          "finnish": "aiheen",
+          "base_form": "aihe",
+          "meaning": "topic"
+        }
+      ],
+      "reply_draft": null,
+      "warnings": [
+        "The year for the registration deadline (7.12.) is not specified."
+      ]
+    }
+  },
+  {
+    "case": "Campus closed (sample 3)",
+    "run": 1,
+    "answer": {
+      "summary": "The campuses will be closed from 23.12.2026 to 6.1.2027. Access is only possible with a pre‑arranged pass, while library e‑resources remain available. Return borrowed devices and clear your lockers before 22.12.",
+      "action_items": [
+        {
+          "task": "Collect borrowed devices and personal items from the lockers",
+          "deadline": "22.12."
+        },
+        {
+          "task": "Arrange a pass for campus entry during the closure",
+          "deadline": null
+        }
+      ],
+      "key_terms": [
+        {
+          "finnish": "kampukset",
+          "base_form": "kampus",
+          "meaning": "campus"
+        },
+        {
+          "finnish": "suljettuina",
+          "base_form": "suljettu",
+          "meaning": "closed"
+        },
+        {
+          "finnish": "kulkukortti",
+          "base_form": "kulkukortti",
+          "meaning": "access card"
+        },
+        {
+          "finnish": "kirjasto",
+          "base_form": "kirjasto",
+          "meaning": "library"
+        },
+        {
+          "finnish": "e-aineistot",
+          "base_form": "e-aineisto",
+          "meaning": "electronic materials"
+        },
+        {
+          "finnish": "kaapit",
+          "base_form": "kaappi",
+          "meaning": "lockers"
+        }
+      ],
+      "reply_draft": null,
+      "warnings": []
+    }
+  },
+  {
+    "case": "Campus closed (sample 3)",
+    "run": 2,
+    "answer": {
+      "summary": "The campuses will be closed from 23.12.2026 to 6.1.2027. Access during the break is only possible with a pre‑arranged kulkukortti. Return any borrowed devices and pick up your belongings from the lockers before 22.12.",
+      "action_items": [
+        {
+          "task": "Collect borrowed devices and personal items from lockers",
+          "deadline": "22.12."
+        },
+        {
+          "task": "Arrange access with kulkukortti if needed",
+          "deadline": null
+        }
+      ],
+      "key_terms": [
+        {
+          "finnish": "kampukset",
+          "base_form": "kampus",
+          "meaning": "campus"
+        },
+        {
+          "finnish": "suljettuina",
+          "base_form": "suljettu",
+          "meaning": "closed"
+        },
+        {
+          "finnish": "kulkukortilla",
+          "base_form": "kulkukortti",
+          "meaning": "access card"
+        },
+        {
+          "finnish": "lainaamasi",
+          "base_form": "lainaama",
+          "meaning": "borrowed"
+        },
+        {
+          "finnish": "kaapit",
+          "base_form": "kaappi",
+          "meaning": "lockers"
+        },
+        {
+          "finnish": "tauon",
+          "base_form": "tauko",
+          "meaning": "break"
+        }
+      ],
+      "reply_draft": null,
+      "warnings": []
+    }
+  },
+  {
+    "case": "Meeting question from Anna",
+    "run": 1,
+    "answer": {
+      "summary": "Anna asks if you will attend the group meeting on Thursday at 10 o'clock and requests a response by Friday.",
+      "action_items": [
+        {
+          "task": "Reply to Anna confirming attendance at the Thursday group meeting",
+          "deadline": "perjantaihin mennessä"
+        }
+      ],
+      "key_terms": [
+        {
+          "finnish": "torstain",
+          "base_form": "torstai",
+          "meaning": "Thursday"
+        },
+        {
+          "finnish": "ryhmätapaamiseen",
+          "base_form": "ryhmätapaaminen",
+          "meaning": "group meeting"
+        },
+        {
+          "finnish": "klo",
+          "base_form": "kello",
+          "meaning": "time (hour)"
+        },
+        {
+          "finnish": "Vastaathan",
+          "base_form": "vastata",
+          "meaning": "please answer"
+        },
+        {
+          "finnish": "perjantaihin",
+          "base_form": "perjantai",
+          "meaning": "Friday"
+        },
+        {
+          "finnish": "mennessä",
+          "base_form": "mennä",
+          "meaning": "by (the time of)"
+        }
+      ],
+      "reply_draft": {
+        "text": "Hei Anna,\n\nKiitos viestistä. Voin osallistua torstain ryhmätapaamiseen klo 10.\n\nTerveisin,\n[Your Name]",
+        "translation": "Hi Anna,\n\nThank you for the message. I can attend the Thursday group meeting at 10 o'clock.\n\nBest regards,\n[Your Name]"
+      },
+      "warnings": [
+        "The exact calendar date of the Thursday meeting is not specified."
+      ]
+    }
+  },
+  {
+    "case": "Meeting question from Anna",
+    "run": 2,
+    "answer": {
+      "summary": "Anna asks if you can attend the Thursday group meeting at 10 am and requests a response by Friday.",
+      "action_items": [
+        {
+          "task": "Reply to Anna confirming attendance at the Thursday group meeting",
+          "deadline": "perjantaihin mennessä"
+        }
+      ],
+      "key_terms": [
+        {
+          "finnish": "ryhmätapaaminen",
+          "base_form": "ryhmätapaaminen",
+          "meaning": "group meeting"
+        },
+        {
+          "finnish": "torstain",
+          "base_form": "torstai",
+          "meaning": "Thursday"
+        },
+        {
+          "finnish": "perjantaihin",
+          "base_form": "perjantai",
+          "meaning": "Friday"
+        },
+        {
+          "finnish": "vastaathan",
+          "base_form": "vastata",
+          "meaning": "please answer"
+        },
+        {
+          "finnish": "klo",
+          "base_form": "kello",
+          "meaning": "time (hour)"
+        }
+      ],
+      "reply_draft": {
+        "text": "Hei Anna,\n\nKiitos viestistä. Voin tulla torstain ryhmätapaamiseen klo 10.\n\nYstävällisin terveisin,\n[Your Name]",
+        "translation": "Hi Anna,\n\nThank you for the message. I can attend the Thursday group meeting at 10 am.\n\nBest regards,\n[Your Name]"
+      },
+      "warnings": []
+    }
+  },
+  {
+    "case": "Library opening hours (no action)",
+    "run": 1,
+    "answer": {
+      "summary": "The library will be open on Saturday from 10:00 to 16:00.",
+      "action_items": [],
+      "key_terms": [
+        {
+          "finnish": "kirjasto",
+          "base_form": "kirjasto",
+          "meaning": "library"
+        },
+        {
+          "finnish": "auki",
+          "base_form": "avata",
+          "meaning": "open"
+        },
+        {
+          "finnish": "lauantai",
+          "base_form": "lauantai",
+          "meaning": "Saturday"
+        },
+        {
+          "finnish": "klo",
+          "base_form": "kello",
+          "meaning": "time (abbr. for hour)"
+        }
+      ],
+      "reply_draft": null,
+      "warnings": []
+    }
+  },
+  {
+    "case": "Library opening hours (no action)",
+    "run": 2,
+    "answer": {
+      "summary": "The library will be open on Saturday from 10:00 to 16:00. No further action is required.",
+      "action_items": [],
+      "key_terms": [
+        {
+          "finnish": "Kirjasto",
+          "base_form": "kirjasto",
+          "meaning": "library"
+        },
+        {
+          "finnish": "auki",
+          "base_form": "auki",
+          "meaning": "open"
+        },
+        {
+          "finnish": "lauantai",
+          "base_form": "lauantai",
+          "meaning": "Saturday"
+        },
+        {
+          "finnish": "klo",
+          "base_form": "klo",
+          "meaning": "time (abbreviation for \"kello\")"
+        }
+      ],
+      "reply_draft": null,
+      "warnings": []
+    }
+  },
+  {
+    "case": "Assignment by e-mail, no year",
+    "run": 1,
+    "answer": {
+      "summary": "You need to send your exercise by email to the given address no later than 15 January at 12:00. For any questions, you can call the provided phone number.",
+      "action_items": [
+        {
+          "task": "Submit the exercise via email to opettaja@esimerkki.fi",
+          "deadline": "15.1. klo 12"
+        }
+      ],
+      "key_terms": [
+        {
+          "finnish": "Palauta",
+          "base_form": "palauttaa",
+          "meaning": "return, submit"
+        },
+        {
+          "finnish": "harjoitustyö",
+          "base_form": "harjoitustyö",
+          "meaning": "exercise, assignment"
+        },
+        {
+          "finnish": "sähköpostilla",
+          "base_form": "sähköposti",
+          "meaning": "by email"
+        },
+        {
+          "finnish": "viimeistään",
+          "base_form": "viimeistään",
+          "meaning": "no later than"
+        },
+        {
+          "finnish": "kysymyksiin",
+          "base_form": "kysymys",
+          "meaning": "questions"
+        },
+        {
+          "finnish": "puhelimessa",
+          "base_form": "puhelin",
+          "meaning": "by phone"
+        }
+      ],
+      "reply_draft": null,
+      "warnings": []
+    }
+  },
+  {
+    "case": "Assignment by e-mail, no year",
+    "run": 2,
+    "answer": {
+      "summary": "You need to return the exercise by email to the given address no later than 15 January at 12:00. For any questions, the sender can be reached by phone.",
+      "action_items": [
+        {
+          "task": "Submit the exercise via email to opettaja@esimerkki.fi",
+          "deadline": "15.1. klo 12"
+        }
+      ],
+      "key_terms": [
+        {
+          "finnish": "Palauta",
+          "base_form": "palauttaa",
+          "meaning": "to return / submit"
+        },
+        {
+          "finnish": "harjoitustyö",
+          "base_form": "harjoitustyö",
+          "meaning": "exercise work / assignment"
+        },
+        {
+          "finnish": "sähköpostilla",
+          "base_form": "sähköposti",
+          "meaning": "by email"
+        },
+        {
+          "finnish": "viimeistään",
+          "base_form": "viimeistään",
+          "meaning": "no later than"
+        },
+        {
+          "finnish": "kysymyksiin",
+          "base_form": "kysymys",
+          "meaning": "questions"
+        },
+        {
+          "finnish": "puhelimessa",
+          "base_form": "puhelin",
+          "meaning": "by phone"
+        }
+      ],
+      "reply_draft": null,
+      "warnings": []
+    }
+  },
+  {
+    "case": "English: report in Moodle",
+    "run": 1,
+    "answer": {
+      "summary": "You are asked to upload your project report to Moodle. The submission deadline is Friday 11.12.2026 at 16:00.",
+      "action_items": [
+        {
+          "task": "Submit project report in Moodle",
+          "deadline": "Friday 11.12.2026 at 16:00"
+        }
+      ],
+      "key_terms": [],
+      "reply_draft": null,
+      "warnings": []
+    }
+  },
+  {
+    "case": "English: report in Moodle",
+    "run": 2,
+    "answer": {
+      "summary": "You are asked to submit your project report via Moodle. The deadline is Friday 11.12.2026 at 16:00.",
+      "action_items": [
+        {
+          "task": "Submit project report in Moodle",
+          "deadline": "Friday 11.12.2026 at 16:00"
+        }
+      ],
+      "key_terms": [],
+      "reply_draft": null,
+      "warnings": []
+    }
+  },
+  {
+    "case": "English: confirm lab session",
+    "run": 1,
+    "answer": {
+      "summary": "Laura asks you to confirm whether you will attend the lab session on Thursday. She needs your response by Wednesday 9.12.",
+      "action_items": [
+        {
+          "task": "Confirm attendance for the lab session",
+          "deadline": "Wednesday 9.12."
+        }
+      ],
+      "key_terms": [],
+      "reply_draft": {
+        "text": "Dear Laura,\n\nThank you for the invitation. I will be able to join the lab session on Thursday.\n\nBest regards,\n[Your Name]",
+        "translation": "Dear Laura,\n\nThank you for the invitation. I will be able to join the lab session on Thursday.\n\nBest regards,\n[Your Name]"
+      },
+      "warnings": []
+    }
+  },
+  {
+    "case": "English: confirm lab session",
+    "run": 2,
+    "answer": {
+      "summary": "Laura asks you to confirm whether you will attend the lab session on Thursday. She needs your answer by Wednesday 9.12.",
+      "action_items": [
+        {
+          "task": "Confirm attendance for Thursday lab session",
+          "deadline": "Wednesday 9.12."
+        }
+      ],
+      "key_terms": [],
+      "reply_draft": {
+        "text": "Dear Laura,\n\nThank you for your message. I will attend the lab session on Thursday.\n\nBest regards,\n[Your Name]",
+        "translation": "Dear Laura,\n\nThank you for your message. I will attend the lab session on Thursday.\n\nBest regards,\n[Your Name]"
+      },
+      "warnings": []
+    }
+  }
+]
