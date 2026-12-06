@@ -138,9 +138,10 @@ All my test findings and decisions: [notes.md](notes.md).
 
 ## Design decisions
 
-- **From learning Finnish to understanding school messages.** My first idea was a tool for
-  learning Finnish from school messages. I changed it, because every student, Finnish speaker
-  or not, needs to know what to do and by when. The word list stayed as a small extra.
+- **Less Finnish learning, more "what do I need to do".** The first version explained Finnish
+  school messages, but while building it I noticed it was focusing too much on learning Finnish.
+  I changed the direction, because every student first needs to know what to do and by when,
+  whether the message is in Finnish or English. The word list stayed as a small extra.
 - **Deadlines are copied, not rewritten.** The AI must copy each deadline exactly from the
   message. Then the student can find it in the original, and the AI cannot quietly change a date
   or add a year. If the year is missing, the AI adds a warning instead of guessing.

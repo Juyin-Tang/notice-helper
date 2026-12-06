@@ -101,8 +101,9 @@ Because the app uses the OpenAI-compatible API, switching provider only meant ch
 
 ## 4. Design decisions
 
-- **Changed direction:** from "learn Finnish from school messages" to "understand school
-  messages and see what to do and by when". Works for Finnish and English messages.
+- **Changed direction:** while building the first version, which explained Finnish school
+  messages, I noticed it was focusing too much on learning Finnish. I changed the focus to
+  "understand school messages and see what to do and by when". Works for Finnish and English messages.
   Reason: more useful to every international student, and closer to Metropolia's need.
 - **Never trust the AI answer:** `parse_json` finds the JSON even with extra text around it;
   `normalise` fills missing fields, drops broken items and limits words to 6.
