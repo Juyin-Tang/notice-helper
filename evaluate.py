@@ -208,7 +208,7 @@ def main():
         "| Check | Result |",
         "| --- | --- |",
         f"| Expected deadlines found | {t['expected_found']} / {t['expected']} |",
-        f"| Deadlines not copied exactly from the message | {t['not_copied']} of {t['deadlines']} |",
+        f"| Deadlines copied exactly from the message | {t['deadlines'] - t['not_copied']} / {t['deadlines']} |",
         f"| Tasks invented for a message that needs no action | {t['extra_tasks']} |",
         f"| Finnish words that really appear in the message | {t['words_in_text']} / {t['words']} |",
         f"| Words listed for English messages (should be 0) | {t['words_for_english']} |",

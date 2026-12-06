@@ -5,7 +5,7 @@
 | Check | Result |
 | --- | --- |
 | Expected deadlines found | 16 / 16 |
-| Deadlines not copied exactly from the message | 0 of 19 |
+| Deadlines copied exactly from the message | 19 / 19 |
 | Tasks invented for a message that needs no action | 0 |
 | Finnish words that really appear in the message | 63 / 67 |
 | Words listed for English messages (should be 0) | 0 |
